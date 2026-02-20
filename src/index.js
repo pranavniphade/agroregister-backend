@@ -9,6 +9,12 @@ import Admin from "./models/admin.model.js";
 import "./models/farmer.model.js";
 import "./models/admin.model.js";
 
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
 // Load environment variables
 dotenv.config({
   path: "./.env",
